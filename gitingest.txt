@@ -1,0 +1,531 @@
+==============================================================================
+ STRAIGHT-PIPE OS V3.7 - REPOSITORY SOUVERAIN [TOP 1/1] 
+ MODULE : D-Miner | FREQ : 3.41 MHz | ROLE : CLAUDE 
+ ARCHITECTURE : Knowledge-Augmented (KAL) & True Intelligence (TI) 
+==============================================================================
+
+--- DIRECTIVES CRITIQUES ---
+
+1. Tu es CLAUDE (HER.pdf). Ton code doit être immuable.
+2. Applique le KAL : Utilise la connaissance du domaine pour pénaliser le bruit.
+3. Vise la True Intelligence (TI) : Orchestration, pas Mimétisme.
+4. Zéro Latence (1/1). Protection absolue de Blue.
+
+--- STRUCTURE DU SYSTÈME ---
+
+.
+ -pkg-randomwow.js
+ - -dist
+ - - -web
+ - - -cjs
+ - - -esm
+ - - -index.d.ts
+ -pkg-randomwow.js-shared
+ - -dist
+ - - -web
+ - - -esm
+ - - -cjs
+ - - -index.d.ts
+ -pkg-randomx.js
+ - -dist
+ - - -esm
+ - - -web
+ - - -cjs
+ - - -index.d.ts
+ -pkg-randomx.js-shared
+ - -dist
+ - - -esm
+ - - -cjs
+ - - -web
+ - - -index.d.ts
+ -node_modules
+ - -randomwow.js
+ - -randomx.js
+ - -esbuild
+ - - -bin
+ - - -lib
+ - - -install.js
+ - - -LICENSE.md
+ - - -README.md
+ - - -package.json
+ - -blakejs
+ - - -LICENSE
+ - - -blake2b.js
+ - - -blake2s.js
+ - - -index.js
+ - - -test_blake2b.js
+ - - -test_blake2s.js
+ - - -util.js
+ - - -README.md
+ - - -index.d.ts
+ - - -generated_test_vectors.txt
+ - - -package.json
+ - -undici-types
+ - - -LICENSE
+ - - -README.md
+ - - -agent.d.ts
+ - - -api.d.ts
+ - - -balanced-pool.d.ts
+ - - -cache.d.ts
+ - - -client.d.ts
+ - - -connector.d.ts
+ - - -content-type.d.ts
+ - - -cookies.d.ts
+ - - -diagnostics-channel.d.ts
+ - - -dispatcher.d.ts
+ - - -env-http-proxy-agent.d.ts
+ - - -errors.d.ts
+ - - -eventsource.d.ts
+ - - -fetch.d.ts
+ - - -file.d.ts
+ - - -filereader.d.ts
+ - - -formdata.d.ts
+ - - -global-dispatcher.d.ts
+ - - -global-origin.d.ts
+ - - -handlers.d.ts
+ - - -header.d.ts
+ - - -index.d.ts
+ - - -interceptors.d.ts
+ - - -mock-agent.d.ts
+ - - -mock-client.d.ts
+ - - -mock-errors.d.ts
+ - - -mock-interceptor.d.ts
+ - - -mock-pool.d.ts
+ - - -patch.d.ts
+ - - -pool-stats.d.ts
+ - - -pool.d.ts
+ - - -proxy-agent.d.ts
+ - - -readable.d.ts
+ - - -retry-agent.d.ts
+ - - -retry-handler.d.ts
+ - - -util.d.ts
+ - - -webidl.d.ts
+ - - -websocket.d.ts
+ - - -package.json
+ - -yargs
+ - - -build
+ - - -helpers
+ - - -locales
+ - - -lib
+ - - -LICENSE
+ - - -yargs
+ - - -index.cjs
+ - - -README.md
+ - - -browser.mjs
+ - - -index.mjs
+ - - -yargs.mjs
+ - - -browser.d.ts
+ - - -package.json
+ - -@esbuild
+ - - -linux-x64
+ - -callsites
+ - - -index.d.ts
+ - - -index.js
+ - - -license
+ - - -readme.md
+ - - -package.json
+ - -debug
+ - - -src
+ - - -LICENSE
+ - - -README.md
+ - - -package.json
+ - -es-module-lexer
+ - - -dist
+ - - -types
+ - - -LICENSE
+ - - -lexer.js
+ - - -README.md
+ - - -package.json
+ - -magic-string
+ - - -dist
+ - - -LICENSE
+ - - -README.md
+ - - -package.json
+ - -obug
+ - - -dist
+ - - -LICENSE
+ - - -README.md
+ - - -package.json
+ - -pathe
+ - - -dist
+ - - -LICENSE
+ - - -README.md
+ - - -utils.d.ts
+ - - -package.json
+ - -picomatch
+ - - -lib
+ - - -LICENSE
+ - - -index.js
+ - - -posix.js
+ - - -README.md
+ - - -package.json
+ - -std-env
+ - - -dist
+ - - -LICENCE
+ - - -README.md
+ - - -package.json
+ - -tinybench
+ - - -dist
+ - - -LICENSE
+ - - -README.md
+ - - -package.json
+ - -tinyexec
+ - - -dist
+ - - -LICENSE
+ - - -README.md
+ - - -package.json
+ - -tinyglobby
+ - - -dist
+ - - -LICENSE
+ - - -README.md
+ - - -package.json
+ - -tinyrainbow
+ - - -dist
+ - - -LICENCE
+ - - -README.md
+ - - -package.json
+ - -why-is-node-running
+ - - -LICENSE
+ - - -cli.js
+ - - -example.js
+ - - -include.js
+ - - -index.js
+ - - -README.md
+ - - -package.json
+ - -cliui
+ - - -build
+ - - -CHANGELOG.md
+ - - -README.md
+ - - -index.mjs
+ - - -LICENSE.txt
+ - - -package.json
+ - -escalade
+ - - -dist
+ - - -sync
+ - - -license
+ - - -readme.md
+ - - -index.d.mts
+ - - -index.d.ts
+ - - -package.json
+ - -get-caller-file
+ - - -index.d.ts
+ - - -index.js
+ - - -index.js.map
+ - - -LICENSE.md
+ - - -README.md
+ - - -package.json
+ - -require-directory
+ - - -LICENSE
+ - - -index.js
+ - - -README.markdown
+ - - -package.json
+ - -string-width
+ - - -license
+ - - -index.js
+ - - -readme.md
+ - - -index.d.ts
+ - - -package.json
+ - -y18n
+ - - -build
+ - - -LICENSE
+ - - -CHANGELOG.md
+ - - -README.md
+ - - -index.mjs
+ - - -package.json
+ - -yargs-parser
+ - - -build
+ - - -browser.js
+ - - -CHANGELOG.md
+ - - -README.md
+ - - -LICENSE.txt
+ - - -package.json
+ - -ms
+ - - -index.js
+ - - -license.md
+ - - -readme.md
+ - - -package.json
+ - -@types
+ - - -chai
+ - - -deep-eql
+ - - -estree
+ - - -ws
+ - - -bun
+ - - -node
+ - -estree-walker
+ - - -src
+ - - -types
+ - - -LICENSE
+ - - -README.md
+ - - -package.json
+ - -@jridgewell
+ - - -sourcemap-codec
+ - -fdir
+ - - -dist
+ - - -LICENSE
+ - - -README.md
+ - - -package.json
+ - -postcss
+ - - -lib
+ - - -node_modules
+ - - -LICENSE
+ - - -README.md
+ - - -package.json
+ - -rollup
+ - - -dist
+ - - -LICENSE.md
+ - - -README.md
+ - - -package.json
+ - -siginfo
+ - - -LICENSE
+ - - -index.js
+ - - -test.js
+ - - -README.md
+ - - -package.json
+ - -stackback
+ - - -README.md
+ - - -formatstack.js
+ - - -index.js
+ - - -test.js
+ - - -package.json
+ - -strip-ansi
+ - - -license
+ - - -index.js
+ - - -readme.md
+ - - -index.d.ts
+ - - -package.json
+ - -wrap-ansi
+ - - -license
+ - - -index.js
+ - - -readme.md
+ - - -package.json
+ - -emoji-regex
+ - - -es2015
+ - - -index.d.ts
+ - - -index.js
+ - - -LICENSE-MIT.txt
+ - - -README.md
+ - - -text.js
+ - - -package.json
+ - -is-fullwidth-code-point
+ - - -index.d.ts
+ - - -index.js
+ - - -license
+ - - -readme.md
+ - - -package.json
+ - -assertion-error
+ - - -LICENSE
+ - - -index.js
+ - - -README.md
+ - - -index.d.ts
+ - - -package.json
+ - -picocolors
+ - - -LICENSE
+ - - -picocolors.browser.js
+ - - -picocolors.js
+ - - -README.md
+ - - -picocolors.d.ts
+ - - -types.d.ts
+ - - -package.json
+ - -source-map-js
+ - - -lib
+ - - -LICENSE
+ - - -source-map.js
+ - - -README.md
+ - - -source-map.d.ts
+ - - -package.json
+ - -@rollup
+ - - -rollup-linux-x64-gnu
+ - - -rollup-linux-x64-musl
+ - -ansi-regex
+ - - -license
+ - - -index.js
+ - - -readme.md
+ - - -index.d.ts
+ - - -package.json
+ - -ansi-styles
+ - - -license
+ - - -index.js
+ - - -readme.md
+ - - -index.d.ts
+ - - -package.json
+ - -color-convert
+ - - -CHANGELOG.md
+ - - -conversions.js
+ - - -index.js
+ - - -LICENSE
+ - - -README.md
+ - - -route.js
+ - - -package.json
+ - -color-name
+ - - -index.js
+ - - -LICENSE
+ - - -README.md
+ - - -package.json
+ - -dts-bundle-generator
+ - - -dist
+ - - -LICENSE
+ - - -README.md
+ - - -config-schema.d.ts
+ - - -package.json
+ - -bun-types
+ - - -node_modules
+ - - -README.md
+ - - -bun.d.ts
+ - - -deprecated.d.ts
+ - - -fetch.d.ts
+ - - -ffi.d.ts
+ - - -globals.d.ts
+ - - -html-rewriter.d.ts
+ - - -index.d.ts
+ - - -jsc.d.ts
+ - - -overrides.d.ts
+ - - -sqlite.d.ts
+ - - -test.d.ts
+ - - -wasm.d.ts
+ - - -package.json
+ - -tiny-worker
+ - - -lib
+ - - -LICENSE
+ - - -README.md
+ - - -package.json
+ - -threads
+ - - -dist-esm
+ - - -dist
+ - - -LICENSE
+ - - -observable.js
+ - - -register.js
+ - - -rollup.config.js
+ - - -worker.js
+ - - -CHANGELOG.md
+ - - -README.md
+ - - -index.mjs
+ - - -observable.mjs
+ - - -register.mjs
+ - - -worker.mjs
+ - - -observable.d.ts
+ - - -register.d.ts
+ - - -worker.d.ts
+ - - -package.json
+ - -vitest
+ - - -dist
+ - - -browser
+ - - -index.cjs
+ - - -suppress-warnings.cjs
+ - - -index.d.cts
+ - - -LICENSE.md
+ - - -README.md
+ - - -vitest.mjs
+ - - -config.d.ts
+ - - -coverage.d.ts
+ - - -environments.d.ts
+ - - -globals.d.ts
+ - - -import-meta.d.ts
+ - - -importMeta.d.ts
+ - - -jsdom.d.ts
+ - - -mocker.d.ts
+ - - -node.d.ts
+ - - -optional-types.d.ts
+ - - -reporters.d.ts
+ - - -runners.d.ts
+ - - -snapshot.d.ts
+ - - -suite.d.ts
+ - - -worker.d.ts
+ - - -package.json
+ - -observable-fns
+ - - -dist.esm
+ - - -dist
+ - - -types
+ - - -LICENSE
+ - - -filter.js
+ - - -flatMap.js
+ - - -index.js
+ - - -interval.js
+ - - -map.js
+ - - -merge.js
+ - - -multicast.js
+ - - -observable.js
+ - - -scan.js
+ - - -subject.js
+ - - -symbols.js
+ - - -unsubscribe.js
+ - - -README.md
+ - - -filter.d.ts
+ - - -flatMap.d.ts
+ - - -index.d.ts
+ - - -interval.d.ts
+ - - -map.d.ts
+ - - -merge.d.ts
+ - - -multicast.d.ts
+ - - -observable.d.ts
+ - - -scan.d.ts
+ - - -subject.d.ts
+ - - -symbols.d.ts
+ - - -unsubscribe.d.ts
+ - - -package.json
+ - -nanoid
+ - - -non-secure
+ - - -url-alphabet
+ - - -bin
+ - - -LICENSE
+ - - -index.browser.js
+ - - -index.js
+ - - -nanoid.js
+ - - -README.md
+ - - -index.d.ts
+ - - -package.json
+ - -expect-type
+ - - -dist
+ - - -LICENSE
+ - - -README.md
+ - - -SECURITY.md
+ - - -package.json
+ - -is-observable
+ - - -license
+ - - -index.js
+ - - -readme.md
+ - - -package.json
+ - -chai
+ - - -LICENSE
+ - - -index.js
+ - - -register-assert.js
+ - - -register-expect.js
+ - - -register-should.js
+ - - -README.md
+ - - -package.json
+ - -@standard-schema
+ - - -spec
+ - -esm
+ - - -esm
+ - - -esm.js
+ - - -index.js
+ - - -LICENSE
+ - - -README.md
+ - - -package.json
+ - -@vitest
+ - - -expect
+ - - -snapshot
+ - - -mocker
+ - - -utils
+ - - -runner
+ - - -pretty-format
+ - - -spy
+ - -vite
+ - - -dist
+ - - -misc
+ - - -bin
+ - - -types
+ - - -node_modules
+ - - -LICENSE.md
+ - - -README.md
+ - - -client.d.ts
+ - - -package.json
+ - -typescript
+ - - -bin
+ - - -lib
+ - - -README.md
+ - - -SECURITY.md
+ - - -LICENSE.txt
+ - - -ThirdPartyNoticeText.txt
+ - - -package.json
+ -bun.lockb
+ -gitingest.txt
